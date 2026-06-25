@@ -1,0 +1,21 @@
+{
+  "project": {
+    "name": "projects/6230189546783040445",
+    "title": "Argentina Soft",
+    "visibility": "PRIVATE",
+    "projectType": "PROJECT_DESIGN",
+    "origin": "STITCH"
+  },
+  "designSystem": {
+    "name": "assets/6974381720803033584",
+    "displayName": "Argentina Soft Design System",
+    "theme": {
+      "colorMode": "DARK",
+      "roundness": "ROUND_EIGHT",
+      "customColor": "#6366F1",
+      "headlineFont": "SPACE_GROTESK",
+      "bodyFont": "INTER",
+      "colorVariant": "NEUTRAL"
+    }
+  }
+}
