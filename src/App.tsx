@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Navbar } from './components/Navbar';
-import { Hero } from './components/Hero';
+// import { Hero } from './components/Hero';
 import { ProductGrid } from './components/ProductGrid';
 import { CartModal } from './components/CartModal';
 import './app-responsive.css';
@@ -11,9 +11,9 @@ function App() {
   return (
     <div className="main-layout">
       <Navbar onOpenCart={() => setIsCartOpen(true)} />
-      
+
       <main style={{ flexGrow: 1 }}>
-        <Hero />
+        {/* <Hero /> */}
         <ProductGrid />
       </main>
 
